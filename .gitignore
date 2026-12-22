@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.db-*
+*.log
+.flask_secret_key
+anchor.txt
+.env
+.env.*
+.DS_Store

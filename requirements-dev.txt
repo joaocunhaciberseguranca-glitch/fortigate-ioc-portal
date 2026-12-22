@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest==9.0.3
+bandit==1.9.2
+pip-audit==2.9.0
